@@ -26,7 +26,7 @@ alertas, navegación paso a paso, paneles e informes.
 
 ---
 
-> **Spatial Map es un producto en la nube alojado en [spatialmap.io](https://spatialmap.io).**
+> **Spatial Map es un producto comercial: en la nube en [spatialmap.io](https://spatialmap.io), o instalado en sus propios servidores como proyecto de Business & services.**
 > El código fuente no está publicado. Las versiones de código abierto anteriores
 > ya no se ofrecen, ni se mantienen ni tienen soporte. Este repositorio contiene
 > la presentación del producto, capturas de pantalla y vídeos.
@@ -104,6 +104,7 @@ Una sola aplicación para cada tipo de edificio. Cada imagen es una instalación
 | | Prueba gratuita | Pro | Business y servicios |
 |---|---|---|---|
 | **Precio** | $0 durante 7 días, sin tarjeta de crédito | **60 $ / mes** o **600 $ / año** | Presupuesto por proyecto |
+| **Alojamiento** | Nuestra nube | Nuestra nube | Nuestra nube o sus propios servidores |
 | **Instalaciones** | Hasta 5 | Hasta 4 | Acordadas por proyecto |
 | **Editor, importación PDF / DWG, AI Map** | Incluido | Incluido | Incluido |
 

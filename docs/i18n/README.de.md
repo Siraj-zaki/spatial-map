@@ -27,7 +27,7 @@ und Berichten.
 
 ---
 
-> **Spatial Map ist ein gehostetes Cloud-Produkt unter [spatialmap.io](https://spatialmap.io).**
+> **Spatial Map ist ein kommerzielles Produkt: in der Cloud unter [spatialmap.io](https://spatialmap.io) oder als Business-&-Services-Projekt auf Ihren eigenen Servern installiert.**
 > Der Quellcode wird nicht veröffentlicht. Frühere Open-Source-Versionen werden
 > nicht mehr angeboten, gepflegt oder unterstützt. Dieses Repository enthält die
 > Produktübersicht, Screenshots und Videos.
@@ -105,6 +105,7 @@ Eine App für jede Art von Gebäude. Jedes Bild ist ein in Spatial Map erstellte
 | | Kostenlose Testversion | Pro | Business und Services |
 |---|---|---|---|
 | **Preis** | $0 für 7 Tage, keine Kreditkarte | **60 $ / Monat** oder **600 $ / Jahr** | Angebot pro Projekt |
+| **Hosting** | Unsere Cloud | Unsere Cloud | Unsere Cloud oder Ihre eigenen Server |
 | **Standorte** | Bis zu 5 | Bis zu 4 | Pro Projekt vereinbart |
 | **Editor, PDF-/DWG-Import, AI Map** | Enthalten | Enthalten | Enthalten |
 

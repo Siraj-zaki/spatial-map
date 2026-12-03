@@ -26,7 +26,7 @@ turn-by-turn wayfinding, dashboards and reports.
 
 ---
 
-> **Spatial Map is a hosted cloud product at [spatialmap.io](https://spatialmap.io).**
+> **Spatial Map is a commercial product: hosted in the cloud at [spatialmap.io](https://spatialmap.io), or installed on your own servers as a Business & services project.**
 > The source code is not published. Earlier open-source releases are no longer
 > offered, maintained or supported. This repository holds the product overview,
 > screenshots and videos.
@@ -104,11 +104,12 @@ real floor plan, with live data on top. Open the [live demos](https://spatialmap
 | | Free trial | Pro | Business & services |
 |---|---|---|---|
 | **Price** | $0 for 7 days, no credit card | **$60 / month** or **$600 / year** | Quoted per project |
+| **Hosting** | Our cloud | Our cloud | Our cloud or your own servers |
 | **Facilities** | Up to 5 | Up to 4 | Agreed per project |
 | **Editor, PDF / DWG import, AI Map** | Included | Included | Included |
 
 A facility is one building or site; floors, shapes, tables and reports don't count.
-Data write-back to your WMS or ERP, extra RTLS vendors, done-for-you mapping and
+On-premises installs, data write-back to your WMS or ERP, extra RTLS vendors, done-for-you mapping and
 custom apps are quoted per project. Full details: **[spatialmap.io/pricing](https://spatialmap.io/pricing)**.
 
 ---

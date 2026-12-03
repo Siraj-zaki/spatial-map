@@ -27,7 +27,7 @@ API. Suivez le tout sur la carte avec cartes de chaleur, alertes, navigation pas
 
 ---
 
-> **Spatial Map est un produit cloud hébergé sur [spatialmap.io](https://spatialmap.io).**
+> **Spatial Map est un produit commercial : hébergé dans le cloud sur [spatialmap.io](https://spatialmap.io), ou installé sur vos propres serveurs dans le cadre d’un projet Business & services.**
 > Le code source n’est pas publié. Les anciennes versions open source ne sont
 > plus proposées, maintenues ni prises en charge. Ce dépôt contient la présentation
 > du produit, des captures d’écran et des vidéos.
@@ -105,6 +105,7 @@ Une seule application pour tous les types de bâtiments. Chaque image est un sit
 | | Essai gratuit | Pro | Business et services |
 |---|---|---|---|
 | **Prix** | $0 pendant 7 jours, sans carte bancaire | **60 $ / mois** ou **600 $ / an** | Devis par projet |
+| **Hébergement** | Notre cloud | Notre cloud | Notre cloud ou vos propres serveurs |
 | **Sites** | Jusqu’à 5 | Jusqu’à 4 | Définis par projet |
 | **Éditeur, import PDF / DWG, AI Map** | Inclus | Inclus | Inclus |
 
